@@ -1,0 +1,18 @@
+doctype html
+html
+    head
+        title Homepage | Solicitudes Bot
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 Solicitudes de Admisión
+        a(href="/update-cobj") Add to this table
+        table
+            tr
+                th Name
+                th Programa de Interés
+                th Canal de Origen
+            each item in data
+                tr
+                    td #{item.properties.name}
+                    td #{item.properties.programa_interes}
+                    td #{item.properties.canal_origen}

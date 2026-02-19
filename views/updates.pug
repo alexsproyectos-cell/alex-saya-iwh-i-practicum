@@ -1,0 +1,19 @@
+doctype html
+html
+    head
+        title= title
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        h1 #{title}
+        a(href="/") Return to the homepage
+        form(method="POST")
+            label Name:
+            input(type="text", name="name", required)
+            label Programa:
+            input(type="text", name="programa_interes", required)
+            label Canal:
+            select(name="canal_origen")
+                option(value="WhatsApp") WhatsApp
+                option(value="Webchat") Webchat
+                option(value="Landing") Landing
+            button(type="submit") Submit
