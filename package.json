@@ -1,0 +1,30 @@
+{
+  "name": "alex-saya-iwh-i-practicum",
+  "version": "1.0.0",
+  "description": "alk demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexsproyectos-cell/alex-saya-iwh-i-practicum.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alexsproyectos-cell/alex-saya-iwh-i-practicum/issues"
+  },
+  "homepage": "https://github.com/alexsproyectos-cell/alex-saya-iwh-i-practicum#readme",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "pug": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^1.0.2"
+  }
+}
